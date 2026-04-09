@@ -1,0 +1,83 @@
+body {
+    font-family: koniblack;
+    background: #ffffff;
+    text-align: center;
+}
+
+@font-face {
+    font-family: 'koniblack';
+    src: url('Koniblack.ttf');
+}
+
+h1 {
+    font-family: 'koniblack';
+    background: #ffabab;
+    color: white;
+    padding: 20px;
+    border-radius: 0 0 30px 30px; 
+}
+
+form {
+    margin: 20px;
+}
+
+.item {
+    margin: 5px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background: #ffcbc1;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+form button {
+    display: inline-block;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    text-align: center;
+    background: white;
+}
+
+.row1 {
+    background: #ffd6d6;
+    font-weight: bold;
+}
+
+.row2 {
+    background: #fff0f0;
+}
+
+.row3 {
+    background: #fff7f7;
+    font-size: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+.done {
+    color: green;
+    background: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.empty {
+    color: red;
+    font-weight: bold;
+}
